@@ -1,0 +1,437 @@
+//Lab 6 main sv file
+module tug_of_war (clk, reset, key3, sw0, ledr, hex1, hex2);
+	input logic clk, reset, key3, key0;
+	output logic [6:0] hex1, hex2;
+	output logic [9:0] ledr;
+	logic prevl, prevr, nandl, nandr, nrone, nr, pnr, nlone, nl, pnl;
+	
+	// State variables
+	enum { winl, lm, lmr1, lmr2, midl, center, midr, rml2, rml1, rm, winr } cState, ncState;
+	// lm -> left most; rm -> right most; r2 -> 2 to the right of; l2 -> 2 to the left of;
+
+	// output logic and next state logic
+	always_comb begin
+			case (cState)
+				// midr -> led3
+				midr: begin
+					ledr[3] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[3] = 1'b0;
+						ncState = lmr2;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[3] = 1'b0;
+						ncState = center;
+					end
+					else ncState = midr;
+				end
+				
+				//rml2 -> led2
+				rml2: begin
+				
+					ledr[2] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[2] = 1'b0;
+						ncState = rml1;
+					end
+					else if(nrone) begin
+						prevl = 1'b0;
+						ledr[2] = 1'b0;
+						ncState = midr;
+					end
+					else ncState = rml2;
+				end
+				
+				//rml1 -> led1
+				rml1: begin
+					ledr[1] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[1] = 1'b0;
+						ncState = rm;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[1] = 1'b0;
+						ncState = rml2;
+					end
+					else ncState = rml1;
+				end
+				
+				//rm -> led0
+				rm: begin
+					ledr[0] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[0] = 1'b0;
+						ncState = rml1;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[0] = 1'b0;
+						ncState = winr;
+					end
+					else ncState = rm;
+				end
+				
+				
+				
+				//center led -> led4
+				center: begin
+					ledr[4] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[4] = 1'b0;
+						ncState = midr;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[4] = 1'b0;
+						ncState = midl;
+					end
+					else ncState = center;
+				end
+				
+				// midl -> led5
+				midl: begin
+					ledr[5] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[5] = 1'b0;
+						ncState = center;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[5] = 1'b0;
+						ncState = lmr2;
+					end
+					else ncState = midl;
+				end
+				
+				//lmr2 -> led6
+				lmr2: begin
+				
+					ledr[6] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[6] = 1'b0;
+						ncState = midl;
+					end
+					else if(nrone) begin
+						prevl = 1'b0;
+						ledr[6] = 1'b0;
+						ncState = lmr1;
+					end
+					else ncState = lmr2;
+				end
+				
+				//lmr1 -> led7
+				lmr1: begin
+					ledr[7] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[7] = 1'b0;
+						ncState = lmr2;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[7] = 1'b0;
+						ncState = lm;
+					end
+					else ncState = lmr1;
+				end
+				
+				//lm -> led8
+				lm: begin
+					ledr[8] = 1'b1;
+					
+					not(pnr, prevr);
+					not(pnl, prevl)
+					not(nr, key0);
+					not(nl, key3);
+					
+					//key is pressed and previous is not the same as current;
+					and(nandl, key3, pnl);
+					and(nandr, key0, pnr);
+					
+					//key is not pressed but the previous one is.
+					and(nrone, prevr, nr);
+					and(nlone, prevl, nl);
+					
+					if(nand1) begin
+						prevl = 1'b1;
+					end
+					else if(nandr) begin
+						prevr = 1'b1;
+					end
+					else if(nrone) begin
+						prevr = 1'b0;
+						ledr[8] = 1'b0;
+						ncState = lmr1;
+					end
+					else if(nlone) begin
+						prevl = 1'b0;
+						ledr[8] = 1'b0;
+						ncState = winl;
+					end
+					else ncState = lm;
+				end
+				
+				winr: begin
+					
+				end
+	end
+	
+	// DFFs
+	always_ff @(posedge clk) begin
+		if (reset)
+			cState <= center;
+			prevl = 1'b0;
+			prevr = 1'b0;
+		else
+			cState <= ncState;
+	end
+endmodule
+
+module centerLight (Clock, Reset, L, R, NL, NR, lightOn);
+	input logic Clock, Reset;
+	// L is true when left key is pressed, R is true when the right key
+	// is pressed, NL is true when the light on the left is on, and NR
+	// is true when the light on the right is on.
+	input logic L, R, NL, NR;
+	// when lightOn is true, the center light should be on.
+	output logic lightOn;
+	
+	always_ff @(posedge Clolk) begin			
+		if(NL and R) lightOn = 1'b1;
+		else if (NR and L) lightOn = 1'b1;
+		else if (reset) lightOn = 1'b1;
+		else lightOn = 1'b0;
+	end	
+	
+	
+	// Your code goes here!!
+endmodule
+
+module normalLight (Clock, Reset, L, R, NL, NR, lightOn);
+	input logic Clock, Reset;
+	// L is true when left key is pressed, R is true when the right key
+	// is pressed, NL is true when the light on the left is on, and NR
+	// is true when the light on the right is on.
+	input logic L, R, NL, NR;
+	// when lightOn is true, the normal light should be on.
+	output logic lightOn;
+	// Your code goes here!!
+	always_ff @(posedge Clolk) begin			
+		if(NL and R) lightOn = 1'b1;
+		else if (NR and L) lightOn = 1'b1;
+		else if (reset) lightOn = 1'b0;
+		else lightOn = 1'b0;
+	end	
+endmodule
+
+
+
+
+module seatac_lights_testbench();
+	logic clk, reset, sw1, sw0;
+	logic led0, led1, led2;
+
+	seatac_lights dut (clk, reset, sw1, sw0, led0, led1, led2);
+
+	// Set up a simulated clock.
+	parameter CLOCK_PERIOD=100;
+	initial begin
+		clk <= 0;
+		forever #(CLOCK_PERIOD/2) clk <= ~clk; // Forever toggle the clock
+	end
+
+ // Set up the inputs to the design. Each line is a clock cycle.
+	initial begin
+									@(posedge clk);
+		reset <= 1;				@(posedge clk); // Always reset FSMs at start
+		reset <= 0; sw1 <= 0; sw0 <= 0; 	@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+		sw1 <= 1; sw0 <= 0;					@(posedge clk);
+		sw1 <= 0; sw0 <= 0; 					@(posedge clk);
+		sw1 <= 1; sw0 <= 0; 					@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+		sw1 <= 0; sw0 <= 1;					@(posedge clk);
+		sw1 <= 0; sw0 <= 0; 					@(posedge clk);
+		sw1 <= 0; sw0 <= 1; 					@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+									@(posedge clk);
+									
+		sw1 <= 0; sw0 <= 0;					@(posedge clk);
+								@(posedge clk);
+		$stop; // End the simulation.
+	end
+endmodule 

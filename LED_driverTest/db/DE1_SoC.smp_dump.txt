@@ -1,0 +1,7 @@
+
+State Machine - |DE1_SoC|Connect4:playGame|playerTurn:turnTables|PS
+Name PS~3 PS~2 
+PS.on1 0 0 
+PS.hold1 0 1 
+PS.on2 1 0 
+PS.hold2 1 1 

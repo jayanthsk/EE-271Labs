@@ -1,0 +1,310 @@
+|DE1_SoC
+CLOCK_500 => CLOCK_500.IN1
+HEX0[0] <= tugofwar_game:action.HEX
+HEX0[1] <= tugofwar_game:action.HEX
+HEX0[2] <= tugofwar_game:action.HEX
+HEX0[3] <= tugofwar_game:action.HEX
+HEX0[4] <= tugofwar_game:action.HEX
+HEX0[5] <= tugofwar_game:action.HEX
+HEX0[6] <= tugofwar_game:action.HEX
+HEX1[0] <= <GND>
+HEX1[1] <= <GND>
+HEX1[2] <= <GND>
+HEX1[3] <= <GND>
+HEX1[4] <= <GND>
+HEX1[5] <= <GND>
+HEX1[6] <= <GND>
+HEX2[0] <= <GND>
+HEX2[1] <= <GND>
+HEX2[2] <= <GND>
+HEX2[3] <= <GND>
+HEX2[4] <= <GND>
+HEX2[5] <= <GND>
+HEX2[6] <= <GND>
+HEX3[0] <= <GND>
+HEX3[1] <= <GND>
+HEX3[2] <= <GND>
+HEX3[3] <= <GND>
+HEX3[4] <= <GND>
+HEX3[5] <= <GND>
+HEX3[6] <= <GND>
+HEX4[0] <= <GND>
+HEX4[1] <= <GND>
+HEX4[2] <= <GND>
+HEX4[3] <= <GND>
+HEX4[4] <= <GND>
+HEX4[5] <= <GND>
+HEX4[6] <= <GND>
+HEX5[0] <= <GND>
+HEX5[1] <= <GND>
+HEX5[2] <= <GND>
+HEX5[3] <= <GND>
+HEX5[4] <= <GND>
+HEX5[5] <= <GND>
+HEX5[6] <= <GND>
+KEY[0] => KEY[0].IN1
+KEY[1] => ~NO_FANOUT~
+KEY[2] => ~NO_FANOUT~
+KEY[3] => KEY[3].IN1
+LEDR[0] <= tugofwar_game:action.LEDR
+LEDR[1] <= tugofwar_game:action.LEDR
+LEDR[2] <= tugofwar_game:action.LEDR
+LEDR[3] <= tugofwar_game:action.LEDR
+LEDR[4] <= tugofwar_game:action.LEDR
+LEDR[5] <= tugofwar_game:action.LEDR
+LEDR[6] <= tugofwar_game:action.LEDR
+LEDR[7] <= tugofwar_game:action.LEDR
+LEDR[8] <= tugofwar_game:action.LEDR
+LEDR[9] <= tugofwar_game:action.LEDR
+SW[0] => ~NO_FANOUT~
+SW[1] => ~NO_FANOUT~
+SW[2] => ~NO_FANOUT~
+SW[3] => ~NO_FANOUT~
+SW[4] => ~NO_FANOUT~
+SW[5] => ~NO_FANOUT~
+SW[6] => ~NO_FANOUT~
+SW[7] => ~NO_FANOUT~
+SW[8] => ~NO_FANOUT~
+SW[9] => reset.IN2
+
+
+|DE1_SoC|clock_divider:cdiv
+clock => divided_clocks[0]~reg0.CLK
+clock => divided_clocks[1]~reg0.CLK
+clock => divided_clocks[2]~reg0.CLK
+clock => divided_clocks[3]~reg0.CLK
+clock => divided_clocks[4]~reg0.CLK
+clock => divided_clocks[5]~reg0.CLK
+clock => divided_clocks[6]~reg0.CLK
+clock => divided_clocks[7]~reg0.CLK
+clock => divided_clocks[8]~reg0.CLK
+clock => divided_clocks[9]~reg0.CLK
+clock => divided_clocks[10]~reg0.CLK
+clock => divided_clocks[11]~reg0.CLK
+clock => divided_clocks[12]~reg0.CLK
+clock => divided_clocks[13]~reg0.CLK
+clock => divided_clocks[14]~reg0.CLK
+clock => divided_clocks[15]~reg0.CLK
+clock => divided_clocks[16]~reg0.CLK
+clock => divided_clocks[17]~reg0.CLK
+clock => divided_clocks[18]~reg0.CLK
+clock => divided_clocks[19]~reg0.CLK
+clock => divided_clocks[20]~reg0.CLK
+clock => divided_clocks[21]~reg0.CLK
+clock => divided_clocks[22]~reg0.CLK
+clock => divided_clocks[23]~reg0.CLK
+clock => divided_clocks[24]~reg0.CLK
+clock => divided_clocks[25]~reg0.CLK
+clock => divided_clocks[26]~reg0.CLK
+clock => divided_clocks[27]~reg0.CLK
+clock => divided_clocks[28]~reg0.CLK
+clock => divided_clocks[29]~reg0.CLK
+clock => divided_clocks[30]~reg0.CLK
+clock => divided_clocks[31]~reg0.CLK
+reset => ~NO_FANOUT~
+divided_clocks[0] <= divided_clocks[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[1] <= divided_clocks[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[2] <= divided_clocks[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[3] <= divided_clocks[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[4] <= divided_clocks[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[5] <= divided_clocks[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[6] <= divided_clocks[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[7] <= divided_clocks[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[8] <= divided_clocks[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[9] <= divided_clocks[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[10] <= divided_clocks[10]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[11] <= divided_clocks[11]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[12] <= divided_clocks[12]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[13] <= divided_clocks[13]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[14] <= divided_clocks[14]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[15] <= divided_clocks[15]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[16] <= divided_clocks[16]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[17] <= divided_clocks[17]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[18] <= divided_clocks[18]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[19] <= divided_clocks[19]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[20] <= divided_clocks[20]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[21] <= divided_clocks[21]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[22] <= divided_clocks[22]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[23] <= divided_clocks[23]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[24] <= divided_clocks[24]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[25] <= divided_clocks[25]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[26] <= divided_clocks[26]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[27] <= divided_clocks[27]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[28] <= divided_clocks[28]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[29] <= divided_clocks[29]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[30] <= divided_clocks[30]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+divided_clocks[31] <= divided_clocks[31]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action
+clk => clk.IN12
+reset => reset.IN12
+L => _.IN1
+R => _.IN1
+LEDR[0] <= <GND>
+LEDR[1] <= LEDR[1].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[2] <= LEDR[2].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[3] <= LEDR[3].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[4] <= LEDR[4].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[5] <= LEDR[5].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[6] <= LEDR[6].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[7] <= LEDR[7].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[8] <= LEDR[8].DB_MAX_OUTPUT_PORT_TYPE
+LEDR[9] <= LEDR[9].DB_MAX_OUTPUT_PORT_TYPE
+HEX[0] <= edgeLight:hex.lightOn
+HEX[1] <= edgeLight:hex.lightOn
+HEX[2] <= edgeLight:hex.lightOn
+HEX[3] <= edgeLight:hex.lightOn
+HEX[4] <= edgeLight:hex.lightOn
+HEX[5] <= edgeLight:hex.lightOn
+HEX[6] <= edgeLight:hex.lightOn
+
+
+|DE1_SoC|tugofwar_game:action|button:p2
+Clock => PS~1.DATAIN
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+pressed => Selector0.IN1
+pressed => NS.on.DATAB
+pressed => PS.DATAA
+pres <= pres.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|button:p1
+Clock => PS~1.DATAIN
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+pressed => Selector0.IN1
+pressed => NS.on.DATAB
+pressed => PS.DATAA
+pres <= pres.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l1
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l2
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l3
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l4
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|centerLight:l5
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l6
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l7
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l8
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|normalLight:l9
+Clock => PS.CLK
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+L => always0.IN0
+R => always0.IN0
+R => always0.IN1
+NL => always0.IN1
+NR => always0.IN1
+lightOn <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE1_SoC|tugofwar_game:action|edgeLight:hex
+Clock => PS~1.DATAIN
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+Reset => PS.OUTPUTSELECT
+L => always0.IN0
+R => always0.IN0
+NL => always0.IN1
+NR => always0.IN1
+lightOn[0] <= lightOn[0].DB_MAX_OUTPUT_PORT_TYPE
+lightOn[1] <= lightOn[1].DB_MAX_OUTPUT_PORT_TYPE
+lightOn[2] <= lightOn[2].DB_MAX_OUTPUT_PORT_TYPE
+lightOn[3] <= lightOn[0].DB_MAX_OUTPUT_PORT_TYPE
+lightOn[4] <= lightOn[0].DB_MAX_OUTPUT_PORT_TYPE
+lightOn[5] <= <VCC>
+lightOn[6] <= lightOn[0].DB_MAX_OUTPUT_PORT_TYPE
+
+

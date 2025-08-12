@@ -1,0 +1,101 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_500'
+Slack : -4.321
+TNS   : -7.920
+
+Type  : Slow 1100mV 85C Model Setup 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -3.273
+TNS   : -647.355
+
+Type  : Slow 1100mV 85C Model Hold 'clock_divider:cdiv|divided_clocks[5]'
+Slack : 0.384
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_500'
+Slack : 0.389
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_500'
+Slack : -0.461
+TNS   : -3.474
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -0.394
+TNS   : -134.353
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_500'
+Slack : -4.207
+TNS   : -8.003
+
+Type  : Slow 1100mV 0C Model Setup 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -3.178
+TNS   : -625.295
+
+Type  : Slow 1100mV 0C Model Hold 'clock_divider:cdiv|divided_clocks[5]'
+Slack : 0.339
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_500'
+Slack : 0.403
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_500'
+Slack : -0.483
+TNS   : -3.747
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -0.394
+TNS   : -130.215
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_500'
+Slack : -3.264
+TNS   : -3.695
+
+Type  : Fast 1100mV 85C Model Setup 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -1.698
+TNS   : -295.568
+
+Type  : Fast 1100mV 85C Model Hold 'clock_divider:cdiv|divided_clocks[5]'
+Slack : 0.185
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_500'
+Slack : 0.189
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_500'
+Slack : -0.485
+TNS   : -1.033
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -0.029
+TNS   : -0.424
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_500'
+Slack : -2.770
+TNS   : -3.091
+
+Type  : Fast 1100mV 0C Model Setup 'clock_divider:cdiv|divided_clocks[5]'
+Slack : -1.485
+TNS   : -257.013
+
+Type  : Fast 1100mV 0C Model Hold 'clock_divider:cdiv|divided_clocks[5]'
+Slack : 0.154
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_500'
+Slack : 0.181
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_500'
+Slack : -0.481
+TNS   : -1.012
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clock_divider:cdiv|divided_clocks[5]'
+Slack : 0.018
+TNS   : 0.000
+
+------------------------------------------------------------

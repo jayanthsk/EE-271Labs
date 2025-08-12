@@ -1,0 +1,383 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Jayanth Kalisi/Documents/University Of Washington/2020-2021/Winter/EE 271Labs/Lab3
+vassignDiscAndStol
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z1 !s110 1612412655
+!i10b 1
+!s100 k]aGcN:[?VDU<9?:AOCN;1
+IjWL^]iO;gUoM6A9<n5L]B2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+!s105 assignDiscAndStol_sv_unit
+S1
+Z3 dC:/Users/Jayanth Kalisi/Documents/University Of Washington/2020-2021/Winter/EE 271Labs/Lab4
+w1611811624
+8./assignDiscAndStol.sv
+F./assignDiscAndStol.sv
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1612412654.000000
+!s107 ./assignDiscAndStol.sv|
+!s90 -reportprogress|300|./assignDiscAndStol.sv|
+!i113 1
+Z6 tCvgOpt 0
+nassign@disc@and@stol
+vDE1_SoC
+R0
+Z7 !s110 1612412654
+!i10b 1
+!s100 ]cI0cGALXNZGY]imb0DQY2
+Igl8M9nzjM:nMV?LAL]Uhh3
+R2
+Z8 !s105 De1_SoC_sv_unit
+S1
+R3
+Z9 w1611206562
+Z10 8./De1_SoC.sv
+Z11 F./De1_SoC.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+Z12 !s107 ./De1_SoC.sv|
+Z13 !s90 -reportprogress|300|./De1_SoC.sv|
+!i113 1
+R6
+n@d@e1_@so@c
+vDE1_SoC_testbench
+R0
+R7
+!i10b 1
+!s100 9i6bfa=QUIIdLIJOI8^Fa2
+I2If14j1gb=GXkN0ohePFz1
+R2
+R8
+S1
+R3
+R9
+R10
+R11
+Z14 L0 16
+R4
+r1
+!s85 0
+31
+R5
+R12
+R13
+!i113 1
+R6
+n@d@e1_@so@c_testbench
+vdigits2
+R0
+R7
+!i10b 1
+!s100 JmF>[4?Z[oHQY:Tj<g]_E2
+IYXRPlB][Q]hmaU;?eBl9K1
+R2
+!s105 digits2_sv_unit
+S1
+R3
+w1611208168
+8./digits2.sv
+F./digits2.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 ./digits2.sv|
+!s90 -reportprogress|300|./digits2.sv|
+!i113 1
+R6
+vDiscountOrStolen
+R0
+R1
+!i10b 1
+!s100 @o4Ok[875ETdRlhacdA;J0
+IBjdTFO3j741hj^aLXGLIT2
+R2
+Z15 !s105 DiscountOrStolen_sv_unit
+S1
+R3
+Z16 w1611812129
+Z17 8./DiscountOrStolen.sv
+Z18 F./DiscountOrStolen.sv
+L0 1
+R4
+r1
+!s85 0
+31
+Z19 !s108 1612412655.000000
+Z20 !s107 ./DiscountOrStolen.sv|
+Z21 !s90 -reportprogress|300|./DiscountOrStolen.sv|
+!i113 1
+R6
+n@discount@or@stolen
+vDiscountOrStolen_testbench
+R0
+R1
+!i10b 1
+!s100 kKYI:mF@F3Z4M<UWoRH_Z3
+I_DXaY=c21aO48DH_MdlD23
+R2
+R15
+S1
+R3
+R16
+R17
+R18
+R14
+R4
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R6
+n@discount@or@stolen_testbench
+vhexmarker
+R0
+R1
+!i10b 1
+!s100 kGP3Ad8j[PWzNao1P[Pib0
+InQEFPTH>>5Rm=`LX;oQe]3
+R2
+Z22 !s105 hexmarker_sv_unit
+S1
+R3
+Z23 w1612407319
+Z24 8./hexmarker.sv
+Z25 F./hexmarker.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R19
+Z26 !s107 ./hexmarker.sv|
+Z27 !s90 -reportprogress|300|./hexmarker.sv|
+!i113 1
+R6
+vhexmarker_testbench
+R0
+R1
+!i10b 1
+!s100 ZZ6YAL:lDiXdhk^a7n46a0
+I@nbcL3NWCeBXi?TIUoDB@1
+R2
+R22
+S1
+R3
+R23
+R24
+R25
+L0 11
+R4
+r1
+!s85 0
+31
+R19
+R26
+R27
+!i113 1
+R6
+vmux2_1
+R0
+R7
+!i10b 1
+!s100 db@k@fnga:kY6M:UDM?iV1
+IJ>QNS`gdkcliNLo;gQk_83
+R2
+Z28 !s105 mux2_1_sv_unit
+S1
+R3
+Z29 w1610417066
+Z30 8./mux2_1.sv
+Z31 F./mux2_1.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+Z32 !s107 ./mux2_1.sv|
+Z33 !s90 -reportprogress|300|./mux2_1.sv|
+!i113 1
+R6
+vmux2_1_testbench
+R0
+R7
+!i10b 1
+!s100 AaPWH7@z6J3I9g7Ce@1ED1
+I;eMHfQ<@c56k5bMBE8Am71
+R2
+R28
+S1
+R3
+R29
+R30
+R31
+L0 8
+R4
+r1
+!s85 0
+31
+R5
+R32
+R33
+!i113 1
+R6
+vmux4_1
+R0
+R7
+!i10b 1
+!s100 E7R1Cg6SkhaPO]9<9MDj:0
+I11V?a:nHG07?Y623?jN2j0
+R2
+Z34 !s105 mux4_1_sv_unit
+S1
+R3
+Z35 w1610574913
+Z36 8./mux4_1.sv
+Z37 F./mux4_1.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+Z38 !s107 ./mux4_1.sv|
+Z39 !s90 -reportprogress|300|./mux4_1.sv|
+!i113 1
+R6
+vmux4_1_testbench
+R0
+R7
+!i10b 1
+!s100 ll]I`8AJLAGZRQV>dh12>3
+IB_e]D4J:@kToLMR8MO<5J1
+R2
+R34
+S1
+R3
+R35
+R36
+R37
+L0 12
+R4
+r1
+!s85 0
+31
+R5
+R38
+R39
+!i113 1
+R6
+vseg7
+R0
+R1
+!i10b 1
+!s100 VN:27`NAPl594g:]<R7kW0
+Ii7f`miR8Q;WB7lZLCa3RY0
+R2
+!s105 seg7_sv_unit
+S1
+R3
+w1612409352
+8./seg7.sv
+F./seg7.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R19
+!s107 ./seg7.sv|
+!s90 -reportprogress|300|./seg7.sv|
+!i113 1
+R6
+vseg7digits
+R0
+R1
+!i10b 1
+!s100 :K7ejE6mmYKc0QXWj?7g10
+I:cd1]^JgLRIkB]B2in;A`3
+R2
+!s105 seg7digits_sv_unit
+S1
+R3
+w1612409478
+8./seg7digits.sv
+F./seg7digits.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R19
+!s107 ./seg7digits.sv|
+!s90 -reportprogress|300|./seg7digits.sv|
+!i113 1
+R6
+vtwo7digits
+R0
+R1
+!i10b 1
+!s100 3VLFGO3jeVU`;1`EVQ47n3
+I_^1f?bO<l^I>4=QSDe>Gi0
+R2
+Z40 !s105 two7digits_sv_unit
+S1
+R3
+Z41 w1612409758
+Z42 8./two7digits.sv
+Z43 F./two7digits.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R19
+Z44 !s107 ./two7digits.sv|
+Z45 !s90 -reportprogress|300|./two7digits.sv|
+!i113 1
+R6
+vtwo7digits_testbench
+R0
+R1
+!i10b 1
+!s100 h`EJ=RmQNkC4QX;=<O>1>2
+Iek_X<WI2>TOWiY[O0QjCX1
+R2
+R40
+S1
+R3
+R41
+R42
+R43
+L0 15
+R4
+r1
+!s85 0
+31
+R19
+R44
+R45
+!i113 1
+R6
